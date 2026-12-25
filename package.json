@@ -1,0 +1,20 @@
+{
+  "name": "@hjanuschka/pi-roam-multi-pass",
+  "version": "0.1.0",
+  "description": "Pi Roam plugin for multi-subscription OAuth pools, fallback chains, presets, and offline account sharing -- reusing pi-multi-pass.",
+  "keywords": [
+    "pi-roam-plugin",
+    "pi-multi-pass",
+    "multi-subscription",
+    "oauth"
+  ],
+  "license": "MIT",
+  "author": "hjanuschka",
+  "type": "module",
+  "dependencies": {
+    "pi-multi-pass": "^1.13.2"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.10.0"
+  }
+}

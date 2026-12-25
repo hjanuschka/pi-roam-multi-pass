@@ -1,0 +1,6 @@
+{
+  "name": "hjanuschka.multi-pass",
+  "version": "0.1.0",
+  "title": "Multi-Pass",
+  "description": "Multi-subscription OAuth account pools, fallback chains, presets, and offline account sharing (reusing pi-multi-pass)."
+}
